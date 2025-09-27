@@ -1,6 +1,6 @@
 # 🌌 Gravity-Sim — Python N-Body Gravity Simulator
 
-**Gravity-Sim** is an internship-ready Python project that simulates gravitational interactions between many bodies.  
+**Gravity-Sim** is a Python project that simulates gravitational interactions between many bodies.  
 It combines computational physics, algorithmic optimization, and real-time visualization into one system.  
 
 The project demonstrates skills in numerical methods, data visualization, software engineering best practices, and performance optimization — making it a strong showcase for both academic and industry opportunities.
