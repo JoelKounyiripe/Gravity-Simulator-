@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gravity-sim"
+version = "0.1.0"
+description = "Internship-ready N-body gravity simulator"
+authors = [{name = "Your Name"}]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pygame>=2.5",
+  "matplotlib>=3.8",
+  "pyyaml>=6.0.1",
+  "tqdm>=4.66",
+  "Pillow>=10.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "hypothesis>=6.98",
+  "mypy>=1.10",
+  "ruff>=0.5",
+  "black>=24.0",
+  "types-PyYAML",
+  "types-tqdm",
+  "numba>=0.60; platform_system != 'Windows' or python_version<'3.13'",
+  "imageio>=2.34",
+]
+
+[project.scripts]
+gravity-sim = "gravity_sim.cli:main"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+select = ["E","F","I","UP","B","SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_ignores = true

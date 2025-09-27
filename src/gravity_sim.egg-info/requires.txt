@@ -1,0 +1,19 @@
+numpy>=1.26
+pygame>=2.5
+matplotlib>=3.8
+pyyaml>=6.0.1
+tqdm>=4.66
+Pillow>=10.0
+
+[dev]
+pytest>=8.0
+hypothesis>=6.98
+mypy>=1.10
+ruff>=0.5
+black>=24.0
+types-PyYAML
+types-tqdm
+imageio>=2.34
+
+[dev:platform_system != "Windows" or python_version < "3.13"]
+numba>=0.60

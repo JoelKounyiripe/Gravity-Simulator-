@@ -1,0 +1,9 @@
+solver: barnes_hut
+integrator: verlet
+n_bodies: 1200
+steps: 8000
+dt: 0.01
+seed: 9
+eps: 0.02
+theta: 0.5
+bounds: 10.0

@@ -1,0 +1,2 @@
+[console_scripts]
+gravity-sim = gravity_sim.cli:main

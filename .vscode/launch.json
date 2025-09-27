@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Interactive",
+      "type": "python",
+      "request": "launch",
+      "module": "gravity_sim.cli",
+      "args": ["run", "--config", "examples/two_body.yaml"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Headless Sim (Plummer)",
+      "type": "python",
+      "request": "launch",
+      "module": "gravity_sim.cli",
+      "args": ["simulate", "--config", "examples/plummer.yaml", "--out", "runs/plummer"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
